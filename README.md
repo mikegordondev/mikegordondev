@@ -1,95 +1,89 @@
-﻿<div align="center">
+<div align="center">
 
 # Michael Gordon
-### Chief Technology Officer & Principal Cloud Solutions Architect
+### Senior Full-Stack & Applied AI Engineer • Cloud & Distributed Systems Architect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Portfolio-181717?style=flat-square&logo=github)](https://github.com/mike190995)
-[![GCP](https://img.shields.io/badge/Google_Cloud-Certified_Architecture-4285F4?style=flat-square&logo=google-cloud)](https://cloud.google.com)
-[![Docker](https://img.shields.io/badge/Containerization-Cloud_Run_Gen2-2496ED?style=flat-square&logo=docker)](https://cloud.google.com/run)
+[![Live Cloud Run Demo](https://img.shields.io/badge/Live_Cloud_Run_App-CompetitorLens_AI-0EA5E9?style=flat-square&logo=google-cloud)](https://competitorlens.ai.studio)
+[![GitHub Portfolio](https://img.shields.io/badge/GitHub-mikegordondev-181717?style=flat-square&logo=github)](https://github.com/mikegordondev?tab=repositories)
+[![Core Stack](https://img.shields.io/badge/TypeScript_%E2%80%A2_Python-React_%E2%80%A2_FastAPI-3178C6?style=flat-square&logo=typescript)](https://github.com/mikegordondev?tab=repositories)
+[![Google Cloud](https://img.shields.io/badge/Google_Cloud-Cloud_Run_%26_Vertex_AI-4285F4?style=flat-square&logo=google-cloud)](https://github.com/cirrus-cloudlab)
 
 <p align="center">
-  <b>10+ Years Architecting Resilient Cloud Infrastructure, High-Throughput Distributed Middleware & Full-Stack Digital Platforms.</b>
+  <b>10+ Years Building Production Web Platforms, High-Reliability Webhook Middleware & Cost-Capped AI Systems on Google Cloud.</b>
 </p>
 
 </div>
 
 ---
 
-### Executive Overview
+### Engineering Overview
 
-As a hands-on Chief Technology Officer and Cloud Architect, I design, modernize, and scale production systems that solve real-world latency, data consistency, and infrastructural constraints. My work focuses on **Google Cloud Platform (GCP)** serverless migrations, **event-driven distributed queueing**, **offline-first enterprise mobile systems**, and **pragmatic AI-native automation**.
+Hands-on Senior Full-Stack & Applied AI Engineer and Technical Lead (CTO at The Lenscape Company Ltd.; Principal Architect at Cirrus Cloud Lab) operating on **AST / UTC-4 (US Eastern workday overlap)**. I design, test, and scale production software built around deterministic guardrails: **Google Cloud** serverless backends, **idempotent distributed queues**, **offline-first B2B commerce PWAs**, and **cost-capped agentic AI workflows**.
 
-Having built digital platforms across the Caribbean and international markets, I specialize in engineering systems that operate reliably under emerging-market infrastructure realities — including high-friction payment landscapes, intermittent mobile connectivity, and localized messaging-first customer engagement.
+Having shipped commercial systems across North American, Caribbean, and international markets, I build software engineered to hold up under messy real-world conditions — strict third-party API rate limits, intermittent mobile connectivity, multi-tenant data boundaries, and predictable monthly cloud unit economics.
 
 ---
 
 ### Core Competencies & Architecture Matrix
 
-| Architectural Domain | Technologies & Frameworks | Production Implementations |
+| Architectural Domain | Technologies & Frameworks | Production Guardrails & Implementations |
 | :--- | :--- | :--- |
-| **Serverless & Cloud Infrastructure** | Google Cloud Run (Gen2), Cloud SQL (PostgreSQL/MySQL), Cloud Storage FUSE, Secret Manager, Cloud Build, Docker, Nginx, Terraform | Stateful-to-stateless enterprise migrations, least-privilege IAM security, containerized microservices, sub-second cold starts. |
-| **Distributed Systems & Event Streaming** | Google Cloud Tasks, Memorystore (Redis), Webhook Ingress Gateways, Prisma ORM, PostgreSQL | Microservice decoupling, strict third-party API rate-limiting buffers (2–5 req/sec), distributed loop-prevention state hashes. |
-| **Edge & Offline-First Engineering** | React, TypeScript, Capacitor Android (SDK 36), IndexedDB, Cloud Firestore, Sharp/Canvas WebP | Offline-first field custody applications, outbox sync reconcilers, client-side canvas rasterization bypassing 1MB document ceilings. |
-| **Applied AI & Agentic Automation** | Google Vertex AI, Gemini 1.5/2.0 Flash & Pro, Gemini Vision, Firecrawl API, Python, Express | WhatsApp headless front-desk agents, multimodal invoice OCR intake pipelines, multi-stage corporate intelligence scrapers. |
-| **High-Performance Frontend Systems** | React 19, TypeScript, Vite, Tailwind CSS v4, GSAP (ScrollTrigger), Lenis Smooth Scroll | Awwwards-tier interactive web platforms, 60fps micro-motion, single-column responsive collapse, zero-layout-shift UI. |
+| **Applied AI & FinOps Guardrails** | Google Vertex AI, Gemini API (Vision, Audio, Search Grounding, `responseSchema`), Anthropic Claude, OpenAI API, Local Gemma 4, Firecrawl, Crawl4AI | Multi-agent WhatsApp concierges, schema-locked OCR intake, private local-hardware LLM pipelines (`$0` token spend), 3-layer daily spend circuit breakers. |
+| **Distributed Middleware & Data Integrity** | TypeScript, Node.js, Python (FastAPI), Google Cloud Tasks, Memorystore (Redis), PostgreSQL, Prisma ORM, Cloud Firestore, BigQuery | Atomic SQL booking locks (`SELECT ... FOR UPDATE NOWAIT`), Redis webhook echo-loop state hashes, API rate-limit buffers (`2–5 req/sec`), row-level tenant isolation. |
+| **Serverless Google Cloud Infrastructure** | Google Cloud Run (Gen2), Cloud SQL (PostgreSQL/MySQL), Cloud Storage FUSE, Secret Manager, Cloud Build, Docker, Nginx | Stateful-to-stateless container migrations, least-privilege IAM, Private IP database hardening, scale-to-zero operational cost governance. |
+| **Offline-First & Interactive Frontend** | React 19, Next.js, TypeScript, Capacitor Android (SDK 36), IndexedDB, Tailwind CSS v4, Three.js / WebGL, Vite 6, GSAP | Offline-first field commerce PWAs, IndexedDB mutation outboxes, client-side sub-1MB WebP compression, zero-layout-shift 60fps editorial interfaces. |
+| **Testing, Verification & Observability** | Pytest, Vitest, Playwright, GitHub Actions (CI), Pydantic v2, Zod, Google Cloud Logging | End-to-end conversational and media-pipeline regression suites, strict runtime contract validation, structured real-time cloud error telemetry. |
 
 ---
 
-### Featured Flagship Repositories
+### Featured Flagship Systems
 
-#### 1. [Serverless WordPress on Google Cloud Run Gen2](https://github.com/mike190995/gcp-serverless-wordpress-cloudrun)
-> **Domain:** Cloud Infrastructure & Legacy Modernization | **Stack:** Cloud Run Gen2, Cloud SQL Proxy, GCS FUSE, Secret Manager, PHP 8.2  
-> Re-architected a legacy monolithic Bitnami Compute Engine VM into a stateless, autoscaling serverless container on GCP. Mounts Google Cloud Storage as a read-write FUSE volume for persistent media, with custom mu-plugin 302 redirects allowing 500MB+ video streaming without hitting Cloud Run's 32MB payload limit.
+> **Note on Repository Provenance & Commit History:** Several repositories below are sanitized reference architectures extracted from private commercial and internal production deployments. Git histories were intentionally squashed prior to open-sourcing to prevent historical secret or client-PII exposure.
 
-#### 2. [Distributed Retail Integration & Sync Engine](https://github.com/mike190995/cloudtasks-retail-sync-engine)
-> **Domain:** Distributed Systems & Microservices | **Stack:** Google Cloud Tasks, Memorystore (Redis), Cloud SQL (PostgreSQL), Prisma, TypeScript  
-> High-reliability headless commerce middleware bridging Lightspeed Retail POS and WooCommerce. Solves webhook echo loops via Redis state hashing and uses Google Cloud Tasks as a distributed rate-limiting buffer to respect strict third-party API quotas.
+#### 1. [CompetitorLens AI: Market Intelligence SaaS with 3-Layer FinOps Shield](https://competitorlens.ai.studio)
+> **Domain:** Live Cloud Run SaaS & FinOps Engineering | **Stack:** React, TypeScript, Node.js/Express, Google Cloud Run, Firestore, Cloud SQL (PostgreSQL), Firebase Auth, Gemini Search Grounding  
+> Live competitive-intelligence web app turning target company URLs into citation-backed executive briefs. Enforces server-side Firebase token verification, row-level PostgreSQL tenant isolation (`owner_user_id`), and a 3-layer FinOps cost shield: `$0.00` Firestore preset caching, rolling 24h per-IP rate limiting, and an automated daily USD spend circuit breaker. *(Companion enrichment engine: [`firecrawl-corporate-intelligence`](https://github.com/mikegordondev/firecrawl-corporate-intelligence))*
 
-#### 3. [Meridian: Offline-First B2B Commerce & Field Custody PWA](https://github.com/mike190995/meridian-b2b-field-commerce)
-> **Domain:** Offline-First Mobile & Multimodal AI | **Stack:** React, Capacitor Android (SDK 36), Cloud Firestore, Gemini Vision, PDF.js  
-> Multi-tenant wholesale field application built for Caribbean distribution (`TTD`, `USD`, `GYD`, `XCD`). Solves Firestore's 1 MiB document limit via on-device canvas WebP compression and implements client-side PDF rasterization to run lightweight Gemini Vision multimodal invoice intake.
+#### 2. [Closr: Event-Driven Agentic WhatsApp CRM & Booking Engine](https://github.com/mikegordondev/closr-agentic-crm)
+> **Domain:** Applied Agentic AI & Transactional Systems | **Stack:** TypeScript, Node.js, Google Cloud Run, Vertex AI / Gemini, PostgreSQL, Firestore, BigQuery, Meta Webhooks  
+> Headless 24/7 revenue and booking CRM ingesting Meta WhatsApp and Instagram webhooks into Cloud Run. Pairs natural LLM tool-calling with database-only authoritative pricing, atomic `SELECT ... FOR UPDATE NOWAIT` PostgreSQL slot locking against concurrent double-bookings, template-locked PDF quote dispatch, and BigQuery funnel analytics.
 
-#### 4. [Closr: Event-Driven Agentic CRM](https://github.com/mike190995/closr-agentic-crm)
-> **Domain:** Applied Generative AI & Event Streaming | **Stack:** Vertex AI, Gemini LLM, BigQuery, Google Cloud Run, Meta Webhooks  
-> AI-native CRM platform ingesting WhatsApp and Instagram webhooks into Cloud Run, routing conversational deal signals to Vertex AI tool-calling agents, and streaming analytics directly into BigQuery.
+#### 3. [Meridian: Offline-First B2B Wholesale & Field Commerce PWA](https://github.com/mikegordondev/meridian-b2b-field-commerce)
+> **Domain:** Offline-First Mobile & Multimodal AI | **Stack:** React, TypeScript, Capacitor Android (SDK 36), IndexedDB, Cloud Firestore, Gemini Vision, Google Drive OAuth, PDF.js  
+> Multi-tenant regional wholesale platform (`TTD`, `USD`, `GYD`, `XCD`) built for intermittent warehouse connectivity. Features scoped Google Drive folder ingestion with content-hash deduplication (`$0` duplicate vision token spend), strict `WholesaleSkuSchema` enum parsing (`CASE`, `BALE`, `DOZEN`, `UNIT`), a Human-in-the-Loop quarantine gate for ambiguous tags, sub-1MB client-side WebP compression, IndexedDB offline outbox sync, and QuickBooks-ready export workflows.
 
-#### 5. [The Helm: Headless WhatsApp Front Desk Agent](https://github.com/mike190995/the-helm)
-> **Domain:** Headless Conversational Microservices | **Stack:** Python, FastAPI/Flask, Docker, WhatsApp Cloud API  
-> Autonomous front-desk service operating natively inside WhatsApp—the primary communication channel in the Caribbean. Handles 24/7 client booking intake, service inquiries, and intelligent ticket routing to human staff.
+#### 4. [Distributed Retail Integration & Sync Engine (LSWOO Core)](https://github.com/mikegordondev/cloudtasks-retail-sync-engine)
+> **Domain:** Distributed Middleware & Rate-Limited Queues | **Stack:** TypeScript, Google Cloud Run, Google Cloud Tasks, Memorystore (Redis), Cloud SQL (PostgreSQL), Prisma ORM  
+> Bidirectional headless commerce middleware synchronizing **5,991 SKU variants** between Lightspeed Retail POS and WooCommerce REST v3. Prevents infinite webhook echo loops via deterministic Redis payload state hashing and buffers outbound mutations through Google Cloud Tasks (`2–5 req/sec`) to avoid `HTTP 429` drops during peak retail traffic.
 
-#### 6. [The Nook: Frictionless Digital Storefront](https://github.com/mike190995/the-nook)
-> **Domain:** Emerging Market E-Commerce | **Stack:** Nginx, Docker, Google Cloud Run, Google Apps Script  
-> Solves Caribbean payment gateway adoption barriers by delivering an instant digital catalog on Cloud Run with direct WhatsApp order generation, cash-on-delivery, and bank transfer settlement.
+#### 5. [The Helm: Headless Multi-Agent WhatsApp Front-Desk Concierge](https://github.com/mikegordondev/the-helm)
+> **Domain:** Multimodal Conversational Microservices | **Stack:** Python, FastAPI, Docker, Google Cloud Run, Vertex AI, Cloud Firestore, WhatsApp Cloud API, Pytest, Playwright  
+> Evolved from live agency booking automation to handle unstructured 24/7 WhatsApp inquiries and `40s+` customer voice notes without rigid menu trees. Separates triage, technical scoping, and itemized multi-service quoting behind structured validation schemas and automated `Pytest` / `Playwright` test suites.
+
+#### 6. [Autonomous Multi-Agent Content & Media Synthesis Pipeline](https://github.com/mikegordondev/autonomous-content-pipeline)
+> **Domain:** Programmatic Media & Multi-Agent Workflows | **Stack:** Python, Remotion (React), FFmpeg, Google Cloud Neural2 TTS, ElevenLabs API, Pytest, Playwright  
+> Three-phase media engineering pipeline combining quantitative YouTube outlier velocity scoring, structured scripting with Human-in-the-Loop state gates, automated Remotion video assembly, broadcast loudness normalization (`EBU R128 / -14 LUFS`), and automatic ElevenLabs-to-Google Cloud TTS failover.
+
+---
+
+### Additional Production & Specialized Architectures
+
+* **[Firecrawl Corporate Intelligence Engine](https://github.com/mikegordondev/firecrawl-corporate-intelligence)** (`Python 3.11 • Firecrawl • Crawl4AI • Pydantic v2`) — Autonomous B2B discovery engine indexing **587 verified businesses** with an 8-tier executive seniority scoring algorithm, WhatsApp link normalization, and CMS/analytics stack fingerprinting.
+* **[Phygital Cohort LMS: Hardware-Bound Authentication](https://github.com/mikegordondev/phygital-cohort-lms)** (`Node.js • React 19 • Cloud Firestore • Web NFC API`) — Vocational certification LMS combining physical NFC smartcard UID taps, browser hardware fingerprint binding, and ephemeral session tokens to prevent proxy attendance.
+* **[Argon Design System & Motion Engineering Showcase](https://github.com/mikegordondev/argon-design-system)** (`React 19 • TypeScript • Tailwind CSS v4 • Motion 12 • GSAP • Vite 6`) — Editorial component and motion architecture featuring systematic Z-index token scales, configurable spring-physics micro-interactions, ScrollTrigger choreography, and Web Audio UI feedback.
+* **[Serverless WordPress on Google Cloud Run Gen2](https://github.com/mikegordondev/gcp-serverless-wordpress-cloudrun)** (`Google Cloud Run Gen2 • Cloud SQL Proxy • Cloud Storage FUSE • Secret Manager • Docker`) — Legacy VM-to-serverless migration mounting Cloud Storage via FUSE with custom `302` media redirects to stream `500MB+` video assets around Cloud Run's `32MB` payload ceiling.
+* **[The Nook: Messaging-First Digital Storefront](https://github.com/mikegordondev/the-nook)** (`Google Cloud Run • Docker • Nginx • Google Apps Script`) — Lightweight emerging-market storefront generating structured WhatsApp orders with bank-transfer and cash-on-delivery settlement flows.
 
 ---
 
-#### 7. [Autonomous Multi-Agent Content Pipeline](https://github.com/mike190995/autonomous-content-pipeline)
-> **Domain:** Applied Generative AI & Video Automation | **Stack:** Python, Remotion (React), Google Cloud TTS, ElevenLabs, EBU R128  
-> Autonomous multi-agent media production engine integrating YouTube social listening with quantitative outlier velocity scoring, triple-hook angle scripting, and automated Remotion video assembly with broadcast loudness normalization (-14 LUFS).
+### Engineering Principles
 
-#### 8. [Firecrawl Corporate Intelligence Engine](https://github.com/mike190995/firecrawl-corporate-intelligence)
-> **Domain:** Data Intelligence & Automated Executive Discovery | **Stack:** Python 3.11, Firecrawl API, Crawl4AI Async, Pydantic v2, Rich  
-> Autonomous B2B executive enrichment engine combining Firecrawl API and token-free Crawl4AI headless browsing. Features an 8-tier seniority hierarchy scoring algorithm, regional WhatsApp link normalizers (`wa.me/1868`), and marketing tech-stack fingerprinting (Meta Pixel, GA4, CMS).
-
-#### 9. [Phygital Cohort LMS: Zero-Trust Hardware-Bound LMS](https://github.com/mike190995/phygital-cohort-lms)
-> **Domain:** Zero-Trust Security & Regulated Technical EdTech | **Stack:** Node.js, Express, React 19, Firebase Firestore / Functions, Web NFC API  
-> Physical-digital hybrid LMS engineered for high-consequence vocational certifications. Enforces Zero-Trust Three-Fold Authentication (physical NFC smartcard UID taps + browser hardware fingerprint binding + ephemeral session cookies) to eliminate proxy attendance and exam fraud.
-
-#### 10. [Argon Design System & Motion Engineering Showcase](https://github.com/mike190995/argon-design-system)
-> **Domain:** Design Engineering & High-Performance UI | **Stack:** React 19, Tailwind CSS v4, Motion 12, GSAP ScrollTrigger, Vite 6  
-> Anti-generic editorial design system showcasing systemic Z-index scale rationing, calibrated taste dials (variance 9/10, motion 9/10), spring micro-interactions, velocity-aware critique stacking, and Web Audio spatial frequency synthesizers.
-
----
-### Technical Leadership & Engineering Values
-
-- **Pragmatic Architecture Over Resume-Driven Development:** Choose the simplest architecture that completely solves the operational problem. Use serverless managed services to eliminate DevOps overhead.
-- **Zero-Trust Security by Default:** Enforce least-privilege service accounts, isolate secrets in Google Secret Manager, and prevent plain-text credentials in container images or repositories.
-- **Resilience Under Constraint:** Design systems that degrade gracefully under poor network conditions, API rate limits, and third-party service outages.
+- **Deterministic Guardrails Around AI:** Keep pricing, inventory counts, and calendar locks inside transactional databases and strict validation schemas; let models handle unstructured human input rather than business math.
+- **Zero-Trust & Tenant Isolation:** Enforce server-side token verification, row-level ownership filters, least-privilege service accounts, and Google Secret Manager isolation across every multi-tenant surface.
+- **Resilience & Predictable Spend:** Build for intermittent networks, third-party rate limits, and hard daily FinOps ceilings before exposing endpoints to public traffic.
 
 ---
 
 <div align="center">
-  <sub>Engineered with precision. Available for strategic advisory, cloud modernization, and principal architecture consulting.</sub>
+  <sub>Engineered with guardrails in Port of Spain, Trinidad & Tobago (AST / UTC-4 • US Eastern Business Hours).<br/>Open to senior remote engineering roles, forward-deployed AI & Google Cloud builds, and production architecture audits.</sub>
 </div>
-
